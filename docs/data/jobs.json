@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-03T06:27:43+08:00",
+ "updated": "2026-12-04T09:48:36+08:00",
  "jobs": [
+  {
+   "category": "一般工讀",
+   "title": "麗媽四季鍋-計時人員及 工讀 生(打烊班)",
+   "company": "麗媽四季鍋-三重集成店(優吉實業社)",
+   "location": "新北市-三重區",
+   "type": "未提供",
+   "experience": "不拘",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "時薪 205 至 210 元",
+   "date": "2026-12-04",
+   "dateText": "",
+   "source": "518",
+   "url": "https://www.518.com.tw/job-ybaoJQ.html",
+   "firstSeen": "2026-11-25",
+   "remote": false,
+   "intern": false,
+   "informal": false,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "一般工讀",
+   "title": "AI 資安分析實習生 AI Security Intern",
+   "company": "AIFT",
+   "location": "臺北市",
+   "type": "實習",
+   "experience": "未提供",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "NT$ 210 - 210 (時薪)",
+   "date": null,
+   "dateText": "一天內更新",
+   "source": "Yourator",
+   "url": "https://www.yourator.co/companies/aift/jobs/49672",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": true,
+   "informal": false,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "家教伴讀",
+   "title": "日文家教（研究所）",
+   "company": "1111家教網 家長案件",
+   "location": "新北市板橋區",
+   "type": "家教",
+   "experience": "未提供",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "時薪 800 ~ 1300",
+   "date": "2026-12-04",
+   "dateText": "",
+   "source": "1111家教網",
+   "url": "https://tutor.1111.com.tw/case/caseDetail.asp?CNo=3807401619823112635358412873306751680676554141",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": false,
+   "informal": true,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
   {
    "category": "一般工讀",
    "title": "行政工讀 生",
@@ -11,7 +74,7 @@
    "workDays": "未提供",
    "onsiteDays": "未提供",
    "salary": "時薪 196 元",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "dateText": "",
    "source": "518",
    "url": "https://www.518.com.tw/job-y3a9A1.html",
@@ -20,7 +83,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -32,7 +95,7 @@
    "workDays": "未提供",
    "onsiteDays": "未提供",
    "salary": "月薪 30,000 至 32,000 元",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "dateText": "",
    "source": "518",
    "url": "https://www.518.com.tw/job-GVmdzA.html",
@@ -41,7 +104,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -53,7 +116,7 @@
    "workDays": "未提供",
    "onsiteDays": "未提供",
    "salary": "時薪 196 元以上",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "dateText": "",
    "source": "518",
    "url": "https://www.518.com.tw/job-Lzb73b.html",
@@ -62,7 +125,259 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "藝術與諮詢",
+   "title": "平面設計師",
+   "company": "立邁實業有限公司",
+   "location": "台北市-士林區",
+   "type": "未提供",
+   "experience": "不拘",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "月薪 40,000 元",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "518",
+   "url": "https://www.518.com.tw/job-GRXOmg.html",
+   "firstSeen": "2026-11-14",
+   "remote": false,
+   "intern": false,
+   "informal": false,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "一般工讀",
+   "title": "85度C台北中研店-晚班正職/ 工讀",
+   "company": "85度C_美源有限公司",
+   "location": "台北市-南港區",
+   "type": "未提供",
+   "experience": "無",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "月薪 36,000 至 41,000 元",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "518",
+   "url": "https://www.518.com.tw/job-L97Z9l.html",
+   "firstSeen": "2026-10-27",
+   "remote": false,
+   "intern": false,
+   "informal": false,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "一般工讀",
+   "title": "【強力招募】客服 工讀 生(WORLD GYM板橋華江店)",
+   "company": "香港商世界健身事業有限公司台灣分公司",
+   "location": "新北市-板橋區",
+   "type": "未提供",
+   "experience": "不拘",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "時薪 196 元",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "518",
+   "url": "https://www.518.com.tw/job-Lk8Ykj.html",
+   "firstSeen": "2026-11-19",
+   "remote": false,
+   "intern": false,
+   "informal": false,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "設計與生涯",
+   "title": "產品設計五部 - Researcher (Consumer Marketing Intelligence)",
+   "company": "仁寶",
+   "location": "台北",
+   "type": "未提供",
+   "experience": "入門／實習（LinkedIn 篩選）",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "未提供",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4471984480",
+   "firstSeen": "2026-10-26",
+   "remote": false,
+   "intern": false,
+   "informal": false,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "一般工讀",
+   "title": "【強力招募】活動促銷 工讀 生(WORLD GYM板橋華江店)",
+   "company": "香港商世界健身事業有限公司台灣分公司",
+   "location": "新北市-板橋區",
+   "type": "未提供",
+   "experience": "不拘",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "時薪 196 元",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "518",
+   "url": "https://www.518.com.tw/job-NqDl0W.html",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": false,
+   "informal": false,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "家教伴讀",
+   "title": "台北大同區 成人日文",
+   "company": "PTT 網友 leokenjenny",
+   "location": "台北大同區",
+   "type": "家教",
+   "experience": "未提供",
+   "workDays": "上課時間：學生上班時間較不固定，希望能每週彈性討論上課時間，預計每週1-2次課程",
+   "onsiteDays": "未提供",
+   "salary": "時薪：600-800",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "PTT HomeTeach",
+   "url": "https://www.ptt.cc/bbs/HomeTeach/M.1796294433.A.621.html",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": false,
+   "informal": true,
+   "fitNote": "非正式貼文，未經查證",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "一般工讀",
+   "title": "NB硬體工程助理 (內湖) - TWPR12512",
+   "company": "仁寶",
+   "location": "台北",
+   "type": "未提供",
+   "experience": "入門／實習（LinkedIn 篩選）",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "未提供",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/jobs/view/4497102506",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": false,
+   "informal": false,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "家教伴讀",
+   "title": "歷史 , 地理家教（國中一年級）",
+   "company": "1111家教網 家長案件",
+   "location": "台北市萬華區",
+   "type": "家教",
+   "experience": "未提供",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "時薪 400 ~ 500",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "1111家教網",
+   "url": "https://tutor.1111.com.tw/case/caseDetail.asp?CNo=1927921849643452535587074644891872881566898154",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": false,
+   "informal": true,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "家教伴讀",
+   "title": "機械學家教（高中職三年級）",
+   "company": "1111家教網 家長案件",
+   "location": "新北市中和區",
+   "type": "家教",
+   "experience": "未提供",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "時薪 550 ~ 600",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "1111家教網",
+   "url": "https://tutor.1111.com.tw/case/caseDetail.asp?CNo=5277421439133722875937561668148215476004176486",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": false,
+   "informal": true,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "家教伴讀",
+   "title": "數學 , 理化 , 物理家教（國中二年級）",
+   "company": "1111家教網 家長案件",
+   "location": "台北市大安區",
+   "type": "家教",
+   "experience": "未提供",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "時薪 400 ~ 700",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "1111家教網",
+   "url": "https://tutor.1111.com.tw/case/caseDetail.asp?CNo=8307671369073512445516070147987653543163321118",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": false,
+   "informal": true,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "家教伴讀",
+   "title": "生物家教（國中一年級）",
+   "company": "1111家教網 家長案件",
+   "location": "新北市土城區",
+   "type": "家教",
+   "experience": "未提供",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "時薪 600 ~ 900",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "1111家教網",
+   "url": "https://tutor.1111.com.tw/case/caseDetail.asp?CNo=3277471819713162155575246857590051634312383517",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": false,
+   "informal": true,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "category": "家教伴讀",
+   "title": "數學 , 化學家教（高中職二年級）",
+   "company": "1111家教網 家長案件",
+   "location": "新北市三重區",
+   "type": "家教",
+   "experience": "未提供",
+   "workDays": "未提供",
+   "onsiteDays": "未提供",
+   "salary": "時薪 600 ~ 800",
+   "date": "2026-12-03",
+   "dateText": "",
+   "source": "1111家教網",
+   "url": "https://tutor.1111.com.tw/case/caseDetail.asp?CNo=3387971859833832935684869740546429626603155676",
+   "firstSeen": "2026-12-04",
+   "remote": false,
+   "intern": false,
+   "informal": true,
+   "fitNote": "",
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -83,49 +398,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "平面設計師",
-   "company": "立邁實業有限公司",
-   "location": "台北市-士林區",
-   "type": "未提供",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "月薪 40,000 元",
-   "date": "2026-12-02",
-   "dateText": "",
-   "source": "518",
-   "url": "https://www.518.com.tw/job-GRXOmg.html",
-   "firstSeen": "2026-11-14",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-12-03"
-  },
-  {
-   "category": "一般工讀",
-   "title": "85度C台北中研店-晚班正職/ 工讀",
-   "company": "85度C_美源有限公司",
-   "location": "台北市-南港區",
-   "type": "未提供",
-   "experience": "無",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "月薪 36,000 至 41,000 元",
-   "date": "2026-12-02",
-   "dateText": "",
-   "source": "518",
-   "url": "https://www.518.com.tw/job-L97Z9l.html",
-   "firstSeen": "2026-10-27",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -167,7 +440,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -188,7 +461,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "設計與生涯",
@@ -209,7 +482,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -230,7 +503,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -251,7 +524,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -293,7 +566,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -314,7 +587,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -377,7 +650,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -398,7 +671,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -461,7 +734,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -482,7 +755,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -503,7 +776,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -570,27 +843,6 @@
   },
   {
    "category": "一般工讀",
-   "title": "【強力招募】客服 工讀 生(WORLD GYM板橋華江店)",
-   "company": "香港商世界健身事業有限公司台灣分公司",
-   "location": "新北市-板橋區",
-   "type": "未提供",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "時薪 196 元",
-   "date": "2026-12-01",
-   "dateText": "",
-   "source": "518",
-   "url": "https://www.518.com.tw/job-Lk8Ykj.html",
-   "firstSeen": "2026-11-19",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-12-03"
-  },
-  {
-   "category": "一般工讀",
    "title": "客服 工讀 生(WORLD GYM台北新店店)",
    "company": "香港商世界健身事業有限公司台灣分公司",
    "location": "新北市-新店區",
@@ -608,7 +860,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -650,7 +902,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -675,27 +927,6 @@
   },
   {
    "category": "一般工讀",
-   "title": "麗媽四季鍋-計時人員及 工讀 生(打烊班)",
-   "company": "麗媽四季鍋-三重集成店(優吉實業社)",
-   "location": "新北市-三重區",
-   "type": "未提供",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "時薪 205 至 210 元",
-   "date": "2026-11-30",
-   "dateText": "",
-   "source": "518",
-   "url": "https://www.518.com.tw/job-ybaoJQ.html",
-   "firstSeen": "2026-11-25",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-11-30"
-  },
-  {
-   "category": "一般工讀",
    "title": "AI數位行銷暨商業開發 實習 生",
    "company": "方礪科技有限公司",
    "location": "台北市-中正區",
@@ -713,7 +944,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -734,7 +965,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -860,7 +1091,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -881,7 +1112,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -902,7 +1133,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -923,7 +1154,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -944,7 +1175,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -1028,7 +1259,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -1049,7 +1280,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -1196,7 +1427,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -1301,7 +1532,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -1407,7 +1638,7 @@
    "informal": false,
    "fitNote": "電商後台行政（非門市）",
    "seed": true,
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -1449,7 +1680,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -1659,7 +1890,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -1785,7 +2016,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -2061,7 +2292,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -2082,7 +2313,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -3544,7 +3775,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -8732,7 +8963,7 @@
    "informal": false,
    "fitNote": "包裝美術設計助理",
    "seed": true,
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -10504,7 +10735,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -12927,7 +13158,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -12948,7 +13179,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -13158,7 +13389,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -14044,7 +14275,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -14065,7 +14296,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -15139,27 +15370,6 @@
    "informal": false,
    "fitNote": "",
    "lastSeen": "2026-11-22"
-  },
-  {
-   "category": "設計與生涯",
-   "title": "產品設計五部 - Researcher (Consumer Marketing Intelligence)",
-   "company": "仁寶",
-   "location": "台北",
-   "type": "未提供",
-   "experience": "入門／實習（LinkedIn 篩選）",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "未提供",
-   "date": "2026-11-11",
-   "dateText": "",
-   "source": "LinkedIn",
-   "url": "https://www.linkedin.com/jobs/view/4471984480",
-   "firstSeen": "2026-10-26",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-12-03"
   },
   {
    "category": "一般工讀",
@@ -17220,7 +17430,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -19090,7 +19300,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -22331,7 +22541,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -23024,7 +23234,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -23037,7 +23247,7 @@
    "onsiteDays": "未提供",
    "salary": "NT$ 200 -  (時薪)",
    "date": null,
-   "dateText": "一個月前更新",
+   "dateText": "一天內更新",
    "source": "Yourator",
    "url": "https://www.yourator.co/companies/langlive/jobs/41017",
    "firstSeen": "2026-10-30",
@@ -23045,7 +23255,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -24350,7 +24560,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -24371,7 +24581,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -25296,7 +25506,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -26716,7 +26926,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26779,7 +26989,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26821,7 +27031,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26842,7 +27052,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26863,7 +27073,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26884,7 +27094,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26905,7 +27115,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26926,7 +27136,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26947,7 +27157,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26968,7 +27178,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -26989,7 +27199,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -27010,7 +27220,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -27031,7 +27241,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -27052,7 +27262,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -27073,7 +27283,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -27094,7 +27304,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "設計與生涯",
@@ -27115,7 +27325,7 @@
    "intern": true,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "一般工讀",
@@ -27136,7 +27346,7 @@
    "intern": false,
    "informal": false,
    "fitNote": "",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -27367,7 +27577,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "藝術與諮詢",
@@ -27725,7 +27935,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "家教伴讀",
@@ -29058,7 +29268,7 @@
    "intern": false,
    "informal": true,
    "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "category": "設計與生涯",
@@ -29818,553 +30028,6 @@
    "informal": false,
    "fitNote": "",
    "lastSeen": "2026-11-01"
-  },
-  {
-   "category": "設計與生涯",
-   "title": "使用者經驗暨產品研究專員｜UX Research / Product Research",
-   "company": "大眾電腦",
-   "location": "台北市內湖區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "週休二日",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "面議",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/96ecd",
-   "firstSeen": "2026-10-19",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "UX 研究方向",
-   "seed": true
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "接案插畫家",
-   "company": "巴巴文化",
-   "location": "台北市文山區",
-   "type": "接案",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "論件計酬28,000~38,000",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/4cmfi",
-   "firstSeen": "2026-10-19",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "接案插畫",
-   "seed": true,
-   "lastSeen": "2026-10-27"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "書籍美術編輯設計",
-   "company": "申朗創意",
-   "location": "新北市中和區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "週休二日",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "月薪32,000~35,000",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/8mcf1",
-   "firstSeen": "2026-10-19",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "seed": true
-  },
-  {
-   "category": "家教伴讀",
-   "title": "線上陪讀輔導老師",
-   "company": "學習王科技",
-   "location": "新北市板橋區",
-   "type": "伴讀",
-   "experience": "不拘",
-   "workDays": "週一至週五 13:30–21:30 排班",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "時薪196~200",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/7ou9x",
-   "firstSeen": "2026-10-19",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "seed": true
-  },
-  {
-   "category": "家教伴讀",
-   "title": "招聘國小、國中、高中各科家教（飛騰新北區）",
-   "company": "飛騰學習顧問",
-   "location": "新北市板橋區",
-   "type": "家教",
-   "experience": "不拘",
-   "workDays": "一週 1～2 次，每次 1.5～2 小時",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "時薪300~800",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/7pqum",
-   "firstSeen": "2026-10-19",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "seed": true
-  },
-  {
-   "category": "一般工讀",
-   "title": "Market Research Intern",
-   "company": "Human8",
-   "location": "Taipei",
-   "type": "實習",
-   "experience": "未提供",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "未提供",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "LinkedIn",
-   "url": "https://www.linkedin.com/jobs/view/4480960350",
-   "firstSeen": "2026-10-19",
-   "remote": false,
-   "intern": true,
-   "informal": false,
-   "fitNote": "市場研究實習，與 UX 研究相關",
-   "seed": true
-  },
-  {
-   "category": "設計與生涯",
-   "title": "產品企劃專員",
-   "company": "雲旭整合科技有限公司",
-   "location": "台北市信義區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "週休二日",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "月薪36,000~40,000元",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/94xy3",
-   "firstSeen": "2026-10-26",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-28"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "遊戲原畫美術設計(新北市新莊區)",
-   "company": "倍特系統整合有限公司",
-   "location": "新北市新莊區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "待遇面議",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/7jv0x",
-   "firstSeen": "2026-10-26",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-26"
-  },
-  {
-   "category": "一般工讀",
-   "title": "出貨工讀生",
-   "company": "新學林出版股份有限公司",
-   "location": "新北市中和區",
-   "type": "兼職／工讀",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "時薪 196",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/8cy6x",
-   "firstSeen": "2026-10-26",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-26"
-  },
-  {
-   "category": "一般工讀",
-   "title": "醫師助理",
-   "company": "美麗境界診所",
-   "location": "台北市信義區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "月薪 30,000~35,000",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/8zfyz",
-   "firstSeen": "2026-10-26",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-26"
-  },
-  {
-   "category": "一般工讀",
-   "title": "細心網路口碑行銷專員/助理(夜班津貼)-歡迎新鮮人投遞",
-   "company": "凱曜網路股份有限公司",
-   "location": "台北市松山區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "月薪 34,000~38,000",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/7nri9",
-   "firstSeen": "2026-10-26",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-26"
-  },
-  {
-   "category": "一般工讀",
-   "title": "讀家補習班錄課工讀生(長期)",
-   "company": "PTT 網友 redduke",
-   "location": "台北/一般",
-   "type": "工讀",
-   "experience": "未提供",
-   "workDays": "(大多為平日晚班及假日班，有少許的平日早午班)",
-   "onsiteDays": "未提供",
-   "salary": "196/hr",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "PTT part-time",
-   "url": "https://www.ptt.cc/bbs/part-time/M.1792425515.A.E1F.html",
-   "firstSeen": "2026-10-26",
-   "remote": false,
-   "intern": false,
-   "informal": true,
-   "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-10-26"
-  },
-  {
-   "category": "一般工讀",
-   "title": "語言中心10/20~10/23(已徵得 謝謝)工讀生$202/h",
-   "company": "PTT 網友 PD",
-   "location": "台北/一般",
-   "type": "工讀",
-   "experience": "未提供",
-   "workDays": "預定排班方式：週六、日休息",
-   "onsiteDays": "未提供",
-   "salary": "202/h",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "PTT part-time",
-   "url": "https://www.ptt.cc/bbs/part-time/M.1792379504.A.F11.html",
-   "firstSeen": "2026-10-26",
-   "remote": false,
-   "intern": false,
-   "informal": true,
-   "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-10-26"
-  },
-  {
-   "category": "一般工讀",
-   "title": "忠孝復興 建案工讀生",
-   "company": "PTT 網友 steveer2000",
-   "location": "台北/一般",
-   "type": "工讀",
-   "experience": "未提供",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "200元/小時",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "PTT part-time",
-   "url": "https://www.ptt.cc/bbs/part-time/M.1792381709.A.6B1.html",
-   "firstSeen": "2026-10-26",
-   "remote": false,
-   "intern": false,
-   "informal": true,
-   "fitNote": "非正式貼文，未經查證",
-   "lastSeen": "2026-10-26"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "Garena - Multimedia Designer 多媒體設計師",
-   "company": "Garena",
-   "location": "Taipei–Keelung Metropolitan area",
-   "type": "未提供",
-   "experience": "入門／實習（LinkedIn 篩選）",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "未提供",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "LinkedIn",
-   "url": "https://www.linkedin.com/jobs/view/4479957136",
-   "firstSeen": "2026-10-26",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-11-17"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "【台灣分公司】 行銷設計師 (Taiwan Branch ― Marketing Designer)",
-   "company": "EpopSoft(Epop)",
-   "location": "台北",
-   "type": "未提供",
-   "experience": "入門／實習（LinkedIn 篩選）",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "未提供",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "LinkedIn",
-   "url": "https://www.linkedin.com/jobs/view/4478271142",
-   "firstSeen": "2026-10-26",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-11-18"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "Graphic designer - Remote",
-   "company": "YO AI Labs",
-   "location": "Hsinchu City",
-   "type": "未提供",
-   "experience": "入門／實習（LinkedIn 篩選）",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "未提供",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "LinkedIn",
-   "url": "https://www.linkedin.com/jobs/view/4479958188",
-   "firstSeen": "2026-10-26",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-27"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "室內設計師",
-   "company": "三宅一秀室內裝修設計有限公司",
-   "location": "台北市大安區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "週休二日",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "待遇面議",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/7lwo6",
-   "firstSeen": "2026-10-27",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-30"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "設計部 - 視覺設計師",
-   "company": "酷客創藝股份有限公司",
-   "location": "台北市信義區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "週休二日",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "待遇面議",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/8a2dw",
-   "firstSeen": "2026-10-27",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-27"
-  },
-  {
-   "category": "家教伴讀",
-   "title": "課輔工讀生",
-   "company": "私立佳瑞英語短期補習班",
-   "location": "台北市內湖區",
-   "type": "兼職／工讀",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "時薪200元",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/92xx7",
-   "firstSeen": "2026-10-28",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-11-10"
-  },
-  {
-   "category": "一般工讀",
-   "title": "2027 Off-Cycle Internship - Global Banking - Taiwan",
-   "company": "瑞銀環球資產管理",
-   "location": "台北",
-   "type": "實習",
-   "experience": "入門／實習（LinkedIn 篩選）",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "未提供",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "LinkedIn",
-   "url": "https://www.linkedin.com/jobs/view/4436706234",
-   "firstSeen": "2026-10-28",
-   "remote": false,
-   "intern": true,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-11-06"
-  },
-  {
-   "category": "家教伴讀",
-   "title": "永齡希望小學_新北分校 (弱勢學童課輔管理專員)",
-   "company": "社團法人新北市教師會",
-   "location": "新北市中和區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "週休二日",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "月薪38,000元以上",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/471nv",
-   "firstSeen": "2026-10-29",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-29"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "Advanced Industrial Designer",
-   "company": "leManoosh",
-   "location": "台北",
-   "type": "未提供",
-   "experience": "入門／實習（LinkedIn 篩選）",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "未提供",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "LinkedIn",
-   "url": "https://www.linkedin.com/jobs/view/4480976674",
-   "firstSeen": "2026-10-29",
-   "remote": false,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-11-01"
-  },
-  {
-   "category": "一般工讀",
-   "title": "Campus Content Creator Intern (Korea)",
-   "company": "Limere",
-   "location": "台北",
-   "type": "實習",
-   "experience": "入門／實習（LinkedIn 篩選）",
-   "workDays": "未提供",
-   "onsiteDays": "未提供",
-   "salary": "未提供",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "LinkedIn",
-   "url": "https://www.linkedin.com/jobs/view/4481222155",
-   "firstSeen": "2026-10-29",
-   "remote": false,
-   "intern": true,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-10-29"
-  },
-  {
-   "category": "藝術與諮詢",
-   "title": "空間視覺設計／平面設計師",
-   "company": "追風企業股份有限公司",
-   "location": "新北市新莊區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "月薪38,000~45,000元",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/962yp",
-   "firstSeen": "2026-11-10",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-11-12"
-  },
-  {
-   "category": "一般工讀",
-   "title": "總務助理",
-   "company": "磊旺工程有限公司",
-   "location": "新北市新莊區",
-   "type": "正職",
-   "experience": "不拘",
-   "workDays": "未提供",
-   "onsiteDays": "未標示遠端（實體）",
-   "salary": "月薪33,000~35,000元",
-   "date": "2026-10-19",
-   "dateText": "",
-   "source": "104",
-   "url": "https://www.104.com.tw/job/96us1",
-   "firstSeen": "2026-11-19",
-   "remote": true,
-   "intern": false,
-   "informal": false,
-   "fitNote": "",
-   "lastSeen": "2026-11-19"
   }
  ]
 }
