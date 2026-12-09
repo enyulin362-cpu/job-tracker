@@ -1,8 +1,8 @@
 {
- "lastRun": "2026-12-08T19:42:40+08:00",
- "total": 1358,
- "newThisRun": 7,
- "removedOld": 15,
+ "lastRun": "2026-12-09T20:24:46+08:00",
+ "total": 1354,
+ "newThisRun": 8,
+ "removedOld": 12,
  "removedByRules": 0,
  "keepDays": 45,
  "sources": {
@@ -24,25 +24,25 @@
     "視覺設計 實習: 403 Client Error: Forbidden for url: https://www.104.com.tw/jobs/search/api/jobs?keyword=%E8%A6%96%E8%A6%BA%E8%A8%AD%E8%A8%88%20%E5%AF%A6%E7%BF%92&page=1&pagesize=30&order=1&area=6001001000,6001002000"
    ],
    "requests": 66,
-   "seconds": 138.1
+   "seconds": 138.4
   },
   "518": {
    "status": "成功",
-   "fetched": 161,
-   "kept": 21,
-   "new": 0,
+   "fetched": 163,
+   "kept": 25,
+   "new": 1,
    "errors": [],
    "requests": 14,
-   "seconds": 17.6
+   "seconds": 17.4
   },
   "PTT": {
    "status": "成功",
-   "fetched": 64,
+   "fetched": 67,
    "kept": 21,
    "new": 1,
    "errors": [],
-   "requests": 29,
-   "seconds": 34.2
+   "requests": 28,
+   "seconds": 33.1
   },
   "Yourator": {
    "status": "成功",
@@ -51,29 +51,27 @@
    "new": 0,
    "errors": [],
    "requests": 20,
-   "seconds": 24.2
+   "seconds": 24.3
   },
   "LinkedIn": {
    "status": "部分成功",
-   "fetched": 56,
-   "kept": 14,
-   "new": 1,
+   "fetched": 68,
+   "kept": 18,
+   "new": 3,
    "errors": [
-    "UI UX Intern: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=UI%20UX%20Intern&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
-    "Design Intern: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Design%20Intern&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
-    "設計實習生: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%E8%A8%AD%E8%A8%88%E5%AF%A6%E7%BF%92%E7%94%9F&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0"
+    "Graphic Designer: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Graphic%20Designer&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0"
    ],
-   "requests": 18,
-   "seconds": 31.1
+   "requests": 16,
+   "seconds": 24.8
   },
   "1111家教網": {
    "status": "成功",
    "fetched": 40,
-   "kept": 33,
-   "new": 5,
+   "kept": 31,
+   "new": 3,
    "errors": [],
    "requests": 4,
-   "seconds": 5.3
+   "seconds": 7.2
   }
  }
 }
