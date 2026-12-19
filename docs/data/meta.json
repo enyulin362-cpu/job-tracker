@@ -1,8 +1,8 @@
 {
- "lastRun": "2026-12-18T14:18:42+08:00",
- "total": 1147,
- "newThisRun": 3,
- "removedOld": 34,
+ "lastRun": "2026-12-19T13:59:41+08:00",
+ "total": 1114,
+ "newThisRun": 7,
+ "removedOld": 40,
  "removedByRules": 0,
  "keepDays": 45,
  "sources": {
@@ -28,7 +28,7 @@
   },
   "518": {
    "status": "成功",
-   "fetched": 160,
+   "fetched": 161,
    "kept": 14,
    "new": 0,
    "errors": [],
@@ -37,12 +37,12 @@
   },
   "PTT": {
    "status": "成功",
-   "fetched": 78,
-   "kept": 18,
-   "new": 0,
+   "fetched": 74,
+   "kept": 19,
+   "new": 2,
    "errors": [],
    "requests": 37,
-   "seconds": 44.0
+   "seconds": 43.9
   },
   "Yourator": {
    "status": "成功",
@@ -55,28 +55,24 @@
   },
   "LinkedIn": {
    "status": "部分成功",
-   "fetched": 42,
-   "kept": 14,
-   "new": 1,
+   "fetched": 60,
+   "kept": 22,
+   "new": 0,
    "errors": [
-    "Product Designer: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Product%20Designer&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
-    "UI UX Intern: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=UI%20UX%20Intern&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
-    "Illustrator: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Illustrator&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
-    "Design Intern: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Design%20Intern&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
-    "Career Consultant: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Career%20Consultant&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
-    "設計實習生: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%E8%A8%AD%E8%A8%88%E5%AF%A6%E7%BF%92%E7%94%9F&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0"
+    "Graphic Designer: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Graphic%20Designer&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
+    "Research Assistant: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Research%20Assistant&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0"
    ],
-   "requests": 20,
-   "seconds": 37.0
+   "requests": 17,
+   "seconds": 28.0
   },
   "1111家教網": {
    "status": "成功",
    "fetched": 40,
-   "kept": 31,
-   "new": 2,
+   "kept": 33,
+   "new": 5,
    "errors": [],
    "requests": 4,
-   "seconds": 6.8
+   "seconds": 5.1
   }
  }
 }
