@@ -1,8 +1,8 @@
 {
- "lastRun": "2026-12-24T15:05:40+08:00",
- "total": 1006,
+ "lastRun": "2026-12-25T15:27:55+08:00",
+ "total": 961,
  "newThisRun": 3,
- "removedOld": 6,
+ "removedOld": 48,
  "removedByRules": 0,
  "keepDays": 45,
  "sources": {
@@ -28,21 +28,21 @@
   },
   "518": {
    "status": "成功",
-   "fetched": 161,
-   "kept": 20,
-   "new": 1,
+   "fetched": 158,
+   "kept": 14,
+   "new": 0,
    "errors": [],
    "requests": 14,
-   "seconds": 17.4
+   "seconds": 17.7
   },
   "PTT": {
    "status": "成功",
-   "fetched": 57,
+   "fetched": 61,
    "kept": 21,
-   "new": 1,
+   "new": 0,
    "errors": [],
-   "requests": 21,
-   "seconds": 24.8
+   "requests": 20,
+   "seconds": 23.4
   },
   "Yourator": {
    "status": "成功",
@@ -55,23 +55,24 @@
   },
   "LinkedIn": {
    "status": "部分成功",
-   "fetched": 68,
-   "kept": 25,
+   "fetched": 65,
+   "kept": 23,
    "new": 0,
    "errors": [
-    "Visual Designer: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Visual%20Designer&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0"
+    "Product Designer: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Product%20Designer&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
+    "設計實習生: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%E8%A8%AD%E8%A8%88%E5%AF%A6%E7%BF%92%E7%94%9F&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0"
    ],
-   "requests": 17,
-   "seconds": 27.9
+   "requests": 16,
+   "seconds": 24.9
   },
   "1111家教網": {
    "status": "成功",
    "fetched": 40,
-   "kept": 30,
-   "new": 1,
+   "kept": 31,
+   "new": 3,
    "errors": [],
    "requests": 4,
-   "seconds": 4.8
+   "seconds": 5.1
   }
  }
 }
