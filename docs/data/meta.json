@@ -1,8 +1,8 @@
 {
- "lastRun": "2026-12-28T15:46:54+08:00",
- "total": 815,
- "newThisRun": 9,
- "removedOld": 55,
+ "lastRun": "2026-12-29T15:58:57+08:00",
+ "total": 768,
+ "newThisRun": 4,
+ "removedOld": 51,
  "removedByRules": 0,
  "keepDays": 45,
  "sources": {
@@ -24,12 +24,12 @@
     "視覺設計 實習: 403 Client Error: Forbidden for url: https://www.104.com.tw/jobs/search/api/jobs?keyword=%E8%A6%96%E8%A6%BA%E8%A8%AD%E8%A8%88%20%E5%AF%A6%E7%BF%92&page=1&pagesize=30&order=1&area=6001001000,6001002000"
    ],
    "requests": 66,
-   "seconds": 138.1
+   "seconds": 138.0
   },
   "518": {
    "status": "成功",
-   "fetched": 158,
-   "kept": 14,
+   "fetched": 157,
+   "kept": 12,
    "new": 0,
    "errors": [],
    "requests": 14,
@@ -37,41 +37,47 @@
   },
   "PTT": {
    "status": "成功",
-   "fetched": 52,
-   "kept": 19,
+   "fetched": 54,
+   "kept": 18,
    "new": 0,
    "errors": [],
-   "requests": 19,
-   "seconds": 22.3
+   "requests": 21,
+   "seconds": 24.7
   },
   "Yourator": {
    "status": "成功",
-   "fetched": 58,
+   "fetched": 57,
    "kept": 26,
-   "new": 0,
+   "new": 2,
    "errors": [],
    "requests": 20,
    "seconds": 24.2
   },
   "LinkedIn": {
    "status": "部分成功",
-   "fetched": 66,
-   "kept": 23,
-   "new": 0,
+   "fetched": 47,
+   "kept": 21,
+   "new": 2,
    "errors": [
-    "UI UX Intern: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=UI%20UX%20Intern&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0"
+    "Visual Designer: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Visual%20Designer&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
+    "Design Intern: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Design%20Intern&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
+    "Career Consultant: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Career%20Consultant&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0",
+    "設計實習生: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=%E8%A8%AD%E8%A8%88%E5%AF%A6%E7%BF%92%E7%94%9F&location=Taipei%20City%2C%20Taiwan&f_TPR=r2592000&f_E=1%2C2&start=0"
    ],
-   "requests": 15,
-   "seconds": 21.8
+   "requests": 18,
+   "seconds": 30.7
   },
   "1111家教網": {
-   "status": "成功",
-   "fetched": 40,
-   "kept": 29,
-   "new": 9,
-   "errors": [],
+   "status": "失敗",
+   "fetched": 0,
+   "kept": 0,
+   "new": 0,
+   "errors": [
+    "伴讀: HTTPSConnectionPool(host='tutor.1111.com.tw', port=443): Read timed out. (read timeout=20.0)",
+    "全部科目: HTTPSConnectionPool(host='tutor.1111.com.tw', port=443): Read timed out. (read timeout=20.0)"
+   ],
    "requests": 4,
-   "seconds": 5.1
+   "seconds": 89.7
   }
  }
 }
